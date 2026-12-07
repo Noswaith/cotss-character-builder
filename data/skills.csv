@@ -1,0 +1,65 @@
+name,stat,specialised,description,sort
+Acrobatics,dex,no,"Acrobatics governs your ability to remain steady on your feet such as balancing on a tight-rope, walking across ice and what-not. It is also used for performing acrobatic tricks, such as flips, cartwheels, et cetera.",1
+Acting,cha,no,"Acting governs your ability to put on a show based on person to person interactions, such as theatrics.",2
+Alchemy,int,no,"Alchemy governs your use of herbs to create strange, magical brews that heal, empower, and produce a variety of positive effects - invisibility, elemental resistance, mana restoration, and much, much more.",3
+Animal Handling,wis,no,"Animal Handling governs your ability to approach, interact and tame with wildlife. Used for interacting with animals and a vital part of the bonding process.",4
+Appraise,int,no,Appraise governs your ability to discern and appraise the value of items - be it magical or mundane.,5
+Archaeology,int,no,Archaeology governs your ability to discover and uncover historical artefacts.,6
+Artistry,wis,yes,Artistry governs your ability to create works of art from the soul. This is a broad skill category with subdivisions.,7
+Athletics,end,no,"Athletics governs your ability to run, hike, jump and other physical exertion.",8
+Attunement,spi,no,"Attunement governs your ability to sense and form connections with magical objects, places and mystical energies.",9
+Blacksmithing,str,no,Blacksmithing governs your ability to do basic metallurgy and craft usable items.,10
+Bluff,cha,no,"Bluff governs your ability to bluff, lie, and verbal trickery.",11
+Body Sense,wis,no,"Body Sense governs your ability to detect changes in posture, mood and motive in those around you.",12
+Breath Control,end,no,"Breath Control governs your ability to hold your breath in hazardous air, underwater environments and how fast you can recover from holding said breath.",13
+Brewing,wis,no,Brewing governs your ability to create drinks - be they alcoholic or non-alcoholic. The liquid counterpart to Cooking.,14
+Carousing,end,no,"Carousing governs your ability to hold in drink, party and sleepless celebrations.",15
+Climbing,str,no,Climbing governs your ability to climb surfaces of a significant height and navigate vertical edges and faces.,16
+Command,ten,no,Command governs your ability to impose order and coordinate others during chaotic or dangerous situations.,17
+Communion,spi,no,"Communion governs your ability to contact and converse with divine, cosmic or extraplanar intelligences.",18
+Composure,ten,no,"Composure governs your ability to remaining calm in various situations as well as concealing fear, anger, pain or surprise.",19
+Concentration,ten,no,"Concentration governs your ability to maintain spells, rituals or delicate work while distracted, injured or threatened.",20
+Construction,str,no,"Construction governs your ability to create, maintain and plan long-term dwellings and buildings from pre-existing plans.",21
+Cooking,wis,no,"Cooking governs your ability to make wonderful meals that provide sustenance and buffs, as well as providing a stable source of income. This skill includes drink making but exclude wines and spirits.",22
+Counterfeiting,int,no,Counterfeiting governs your ability to make a convincing fake of high value of any sort of item.,23
+Craft,int,yes,Craft is a specialised skill for making a particular kind of item. Add one character entry for each craft.,24
+Diplomacy,cha,no,"Diplomacy governs your ability to work with NPCs and successfully change their mind, make deals or other sort of social contract crafting.",25
+Disable Device,dex,no,Disable Device governs your ability to disable man-made traps with dexterous digits.,26
+Disguise,cha,no,Disguise governs your ability to blend in a social situation and convince others that you are someone completely different.,27
+Dreaming,spi,no,"Dreaming governs your ability to slowly tap into lucid dreaming, controlling your sleep - or possibly others - and ensuring you have a well-rested night.",28
+Enchanting,int,no,"Enchanting governs your ability to disenchant surplus items and use the residue to permanently augment equipment of their choosing. With the right incantations and materials, an enchanter can add bonuses to their armor or weapons, making them stronger, faster, or more resilient.",29
+Engineering,int,no,"Engineering governs your ability to create gizmos, gadgets and eventually scale up to larger constructs.",30
+Escape,dex,no,"Escape governs your ability to get out of manacles, ropes and other bindings.",31
+Etiquette,cha,no,"Etiquette governs your ability to perform the correct conduct, titles, customs and protocol within formal societies or organisations.",32
+First Aid,wis,no,"First Aid governs your ability to patch up wounds, provide medical aid and repair physical injuries without needing magical or alchemical resources.",33
+Fishing,dex,no,"Fishing governs your ability to be quick, sturdy and nimble with a fishing rod to catch fish, create lures and chart schools of fish.",34
+Fortune-Telling,spi,no,"Fortune-Telling governs your ability to try and deduce the fates, fortunes and futures of those around you.",35
+Herbalism,wis,no,"Herbalism governs your ability to carefully harvest the helpful and potent herbs found throughout the world. Use keen senses to seek out the rarest and most precious flora, which can be transformed by other professions' mystic recipes.",36
+Inscription,int,no,"Inscription governs your ability to use mystical inks to weave words of power into glyphs that can improve heroes' skills and abilities, and add special effects not possible by normal means, as well as mill herbs into aforementioned inks.",37
+Instrument,cha,yes,Instrument is a specialised skill for playing a particular instrument. Add one character entry for each instrument.,38
+Interrogation,ten,no,"Interrogation governs your ability to strike fear into another person to extract information, torture is optional - but implied.",39
+Intimidation,str,no,Intimidation governs your ability to use your physical looks into scaring and disarming foes or civilians into getting what you want.,40
+Jewelcrafting,int,no,"Jewelcrafting governs your ability to unlock the surprising power in precious stones, creating potent jewelry and trinkets. They craft rings, amulets, and other objects of known mystical power.",41
+Knowledge,int,yes,Knowledge is a specialised skill for expertise in a particular subject. Add one character entry for each subject.,42
+Leatherworking,dex,no,"Leatherworking governs your ability to craft items out of leather hides, predominantly armours but also stuff such as quivers, tents and other bits and pieces.",43
+Lifting,str,no,"Lifting governs your ability to carry, drag, lift and move heavy objects across long distances.",44
+Linguistics,int,no,Linguistics governs your ability to learn a new language and discern which is being spoken.,45
+Lockpicking,dex,no,"Lockpicking governs your ability to unlock doors, chests and other things held back by locks.",46
+Meditation,spi,no,"Meditation governs your ability to meditate more efficiently, that is, block out disturbances, gain answers faster and such.",47
+Mediumship,spi,no,"Mediumship governs your ability to see the unseen and community with echoes, spirits and other spectral entities.",48
+Mental Strength,ten,no,"Mental Strength is your ability to withstand mental torture, exhaustion and fatigue.",49
+Mercantilism,cha,no,Mercantilism governs your ability to sell goods to hard audiences and at a higher value.,50
+Mining,str,no,"Mining governs your ability to pursue valuable and useful ores, extracting them straight from the earth with their picks.",51
+Navigation,wis,no,Navigation governs your ability to transverse the world.,52
+Perception,wis,no,"Perception governs your ability to spot, hear, or otherwise detect the presence of something. It measures your general awareness of your surroundings and the keenness of your senses.",53
+Performance,cha,no,"Performance governs your ability to put on a musical show, or some form of one-to-many public entertainment.",54
+Riding,dex,no,Riding governs your ability to control a mount and performing difficult mounted manoeuvres.,55
+Ritualism,spi,no,"Ritualism governs your ability to perform formal magical rites, coordinating participants and preserving the rite’s metaphysical integrity.",56
+Sleight of Hand,dex,no,"Sleight of Hand governs your ability to swap items in and out of people's inventories, pickpocket-based thievery and other physical deceptions.",57
+Spellcraft,int,no,"Spellcraft governs your ability to decipher and understand spells, glyphs, magical creatures and other such wonders.",58
+Stealth,dex,no,"Stealth governs your ability to conceal yourself, others, and objects and hide from being perceived, found or noticed.",59
+Survival,end,no,"Survival governs your ability to physically survive a plethora of environmental conditions, including hunger and thirst.",60
+Swimming,end,no,"Swimming governs your ability to remain afloat, diving, swimming against currents and moving through water safely.",61
+Tailoring,dex,no,Tailoring governs your ability to make and produce cloth-based articles of clothing.,62
+Tracking,wis,no,"Tracking governs your ability to follow physical trails and determining their age, direction, number and pace.",63
+Woodcutting,str,no,"Woodcutting governs your ability to harvest and process wood into timber for crafts, construction and firewood.",64

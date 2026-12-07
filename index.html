@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A lightweight character sheet editor for the Cult of the Sulphur Sands.">
+  <meta name="theme-color" content="#1a1713">
+  <title>Character Builder | Cult of the Sulphur Sands</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="wrap mast-inner"><div><p class="eyebrow">Cult of the Sulphur Sands</p><h1>Character Builder</h1><p class="lede">Prepare your character for the next adventure.</p></div><div class="sigil" aria-hidden="true">☀</div></div></header>
+<main class="wrap">
+  <div id="load-status" role="status" class="notice">Loading the skill catalogue…</div>
+  <noscript>This character builder requires JavaScript.</noscript>
+  <div id="editor" hidden>
+    <div class="sticky"><nav aria-label="Character sections"><a href="#identity">Identity</a><a href="#attributes">Attributes</a><a href="#skills">Skills</a><a href="#resources">Resources</a><a href="#abilities">Abilities</a><a href="#export">Export</a></nav><div class="budget-strip"><div><span>Attribute points left</span><strong id="stat-left">64</strong></div><div><span>Skill points left</span><strong id="skill-left">60</strong></div><span id="save-status" role="status">Not yet saved</span></div></div>
+    <section id="identity" class="panel"><p class="eyebrow">01 / Identity</p><h2>The character</h2><div class="fields identity-fields"><label>Character name<input id="name" maxlength="120" autocomplete="off" placeholder="Name"></label><label>Race<input id="race" maxlength="100" placeholder="e.g. Vulpera"></label><label>Class<input id="className" maxlength="100" placeholder="e.g. Warlock"></label><label>Level<input id="level" type="number" min="1" step="1" value="1"></label><label>Background / title<input id="background" maxlength="160" placeholder="Optional"></label></div></section>
+    <section id="attributes" class="panel"><p class="eyebrow">02 / Attributes</p><h2>Core attributes</h2><p class="muted" id="attribute-rule"></p><div id="attribute-list" class="attributes-grid"></div></section>
+    <section id="skills" class="panel"><p class="eyebrow">03 / Skills</p><h2>Skills &amp; specialisations</h2><p class="muted">Allocate ranks and enter any approved racial and class bonuses. Descriptions are drawn directly from the Cult's skill catalogue.</p><div class="filters"><label>Find a skill<input type="search" id="skill-search" placeholder="Search names or descriptions"></label><label>Governing attribute<select id="skill-filter"><option value="">All attributes</option></select></label><div class="filter-actions"><button id="expand-all" type="button" class="secondary">Expand all</button><button id="collapse-all" type="button" class="secondary">Collapse all</button></div></div><p id="skill-count" class="muted" aria-live="polite"></p><div id="skill-list" class="skill-grid"></div></section>
+    <section id="resources" class="panel"><p class="eyebrow">04 / Resources</p><h2>Resources &amp; conditions</h2><p class="muted">Enter approved current and maximum values. Add any class-specific resource you need.</p><div id="resource-list"></div><button id="add-resource" type="button" class="secondary">+ Add resource</button><label class="space-top">Conditions<textarea id="conditions" rows="3" placeholder="Active conditions or injuries"></textarea></label></section>
+    <section id="abilities" class="panel"><p class="eyebrow">05 / Abilities</p><h2>Abilities &amp; notes</h2><p class="muted">Write your approved abilities and their exact effects. No spell rules are calculated here.</p><div class="fields notes-fields"><label>Passives<textarea id="passives" rows="5" placeholder="Name, effects and restrictions"></textarea></label><label>Spells &amp; abilities<textarea id="spells" rows="5" placeholder="Name, costs, dice, effects"></textarea></label><label>Inventory<textarea id="inventory" rows="4"></textarea></label><label>Biography<textarea id="biography" rows="4"></textarea></label></div></section>
+    <section id="export" class="panel export-panel"><p class="eyebrow">06 / Export</p><h2>Your character sheet</h2><p class="muted">Download a readable, standardised Markdown file for the DM. Unspent points are permitted; overspending and invalid values are not.</p><div id="validation" role="status"></div><div class="actions"><button id="download" type="button">Download .md</button><button id="copy" type="button" class="secondary">Copy Markdown</button><button id="reset" type="button" class="danger">Reset character</button></div><p id="export-status" role="status" class="muted"></p><details><summary>Preview Markdown</summary><pre id="preview"></pre></details></section>
+  </div>
+</main>
+<footer class="wrap">· Cult of the Sulphur Sands ·</footer>
+</body></html>

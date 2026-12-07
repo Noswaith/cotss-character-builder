@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {parseCsv,modifier,budgets,fresh,emptySpec,total,validate,usage,restore} from '../js/model.js';
+import {markdown,filename} from '../js/markdown.js';
+const csv=readFileSync(new URL('../data/skills.csv',import.meta.url),'utf8');const cat=parseCsv(csv);const config=JSON.parse(readFileSync(new URL('../data/system.json',import.meta.url),'utf8'));
+const make=()=>{const c=fresh(cat);c.name='Mekari Ashweaver';return c;};
+test('original catalogue: 64 skills and four specialisation groups',()=>{assert.equal(cat.length,64);assert.deepEqual(cat.filter(s=>s.specialised).map(s=>s.name),['Artistry','Craft','Instrument','Knowledge']);assert.match(cat[0].description,/tight-rope/);});
+test('CSV handles escaped quotes, quoted commas and line breaks',()=>{const rows=parseCsv('name,stat,specialised,description,sort\r\nTest,int,no,"one, two ""quoted""\r\nnext",1\r\n');assert.equal(rows[0].description,'one, two "quoted"\r\nnext');});
+test('attribute formula incl zero and negative modifiers',()=>{assert.deepEqual([0,3,18,19,10,13,5,21,7,32].map(modifier),[-2,-1,7,7,3,4,0,8,1,14]);});
+test('flat skill budgets and starting cap',()=>{assert.deepEqual(budgets(1,config),{stats:64,skills:60,cap:32});assert.deepEqual(budgets(5,config),{stats:80,skills:84,cap:48});});
+test('reject overspending, negative ranks, and excessive starting attributes',()=>{const c=make();c.attributes.str=33;c.attributes.end=32;c.skills.Acrobatics.ranks=61;c.skills.Acting.ranks=-1;const e=validate(c,cat,config).join(' ');assert.match(e,/Strength/);assert.match(e,/Attribute budget exceeded/);assert.match(e,/Acting: ranks/);c.skills.Acting.ranks=0;assert.match(validate(c,cat,config).join(' '),/Skill budget exceeded/);});
+test('no per-skill rank cap, race and class bonuses only',()=>{const c=make();c.attributes.int=19;c.skills.Spellcraft={ranks:60,race:2,classBonus:3};assert.equal(total(c.skills.Spellcraft,19),72);assert.equal(validate(c,cat,config).length,0);});
+test('specialisations consume shared skill points and reject duplicates',()=>{const c=make();c.skills.Knowledge=[{...emptySpec(),name:'Demonology',ranks:10},{...emptySpec(),name:'demonology',ranks:5}];assert.equal(usage(c,cat).skills,15);assert.match(validate(c,cat,config).join(' '),/duplicate specialisation/);});
+test('resource validation, export escaping and restore',()=>{const c=make();c.resources[0]={name:'Health',current:6,max:5};assert.match(validate(c,cat,config).join(' '),/Health/);c.resources[0].max=10;c.name='A | B';c.passives='## Example\nText';const md=markdown(c,cat,config);assert.match(md,/sheet_version: 1/);assert.ok(md.includes('A \\| B'));assert.ok(md.includes('> ## Example'));assert.deepEqual(restore({version:1,character:c},cat),c);assert.equal(filename('A/B'),'A-B.md');});
